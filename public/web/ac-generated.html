@@ -1,0 +1,359 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="icon" href="favicon.png" type="../favicon.png" sizes="16x16" />
+    <title>Mobile App</title>
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link href="css/animate.css" rel='stylesheet' type='text/css' />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <nav id="sidebar" class="side-nav">
+        <div id="dismiss">
+            <ion-icon name="arrow-back-outline"></ion-icon>
+        </div>
+        <div class="sidebar-header">
+            <center>
+                <div class="logo"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></div>
+            </center>
+        </div>
+        <ul class="list-unstyled components">
+            <li><a href="home.html">
+                    <ion-icon name="create-outline"></ion-icon> Create
+                </a>
+            </li>
+            <li><a href="report.html">
+                    <ion-icon name="book-outline"></ion-icon> Report
+                </a>
+            </li>
+            <li><a href="monthly-report.html">
+                    <ion-icon name="book-outline"></ion-icon> Monthly Report
+                </a>
+            </li>
+            <li><a href="transaction.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Transaction
+                </a>
+            </li>
+            <li>
+                <a href="search.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Advanced Search
+                </a>
+            </li>
+
+            <li>
+                <a href="#ac" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> A/C Management
+                </a>
+                <ul class="collapse list-unstyled" id="ac">
+                    <li>
+                        <a href="new-acs.html">New A/C Lists</a>
+                    </li>
+                    <li>
+                        <a href="ac-generated.html">A/C Generated</a>
+                    </li>
+                    <li>
+                        <a href="informed-to-customers.html">Informed to Customers</a>
+                    </li>
+                    <li>
+                        <a href="ac-delivered.html">A/C Delivered</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#homeSubmenu" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> My Account
+                </a>
+                <ul class="collapse list-unstyled" id="homeSubmenu">
+                    <li>
+                        <a href="profile.html">Edit Profile</a>
+                    </li>
+                    <li>
+                        <a href="password.html">Reset Password</a>
+                    </li>
+                    <li>
+                        <a href="cash.html">Cash Management</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="logout.html">
+                    <ion-icon name="power-outline"></ion-icon> Logout
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <!-- -->
+    <div class="main-wrap inner-page">
+        <header>
+            <nav class="top-nav">
+                <ul>
+                    <li>
+                    	<a href="#" class="toggle-btn" id="sidebarCollapse">
+                            <ion-icon name="menu-outline"></ion-icon>
+                        </a>
+                    </li>
+                    <li><a href="#" class="brand"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></a></li>
+                    <li>
+                        <fieldset class="search-box">
+                            <input type="text" class="form-control" placeholder="Find something here" id="search">
+                        </fieldset>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <section class="fluid-box product-details pb-90">
+            <div class="container">
+                <div>
+                    <div class="form-group has-search">
+                        <span class="form-control-feedback">
+                            <ion-icon name="search-outline"></ion-icon>
+                        </span>
+                        <input type="text" id="searchQuery" class="form-control" placeholder="Search">
+                    </div>
+                </div>
+                <br>
+                <div id="bookings"></div>
+            </div>
+        </section>
+        <nav class="navbar">
+            <ul>
+                <li>
+                	<a href="home.html">
+                        <ion-icon name="create-outline"></ion-icon><br>Create
+                    </a>
+                </li>
+                <li>
+                	<a href="report.html">
+                        <ion-icon name="book-outline"></ion-icon><br>Report
+                    </a>
+                </li>
+                <li>
+                	<a href="transaction.html" class="active">
+                        <ion-icon name="swap-horizontal-outline"></ion-icon><br>Transaction
+                    </a>
+                </li>
+                <li>
+                	<a href="profile.html">
+                        <ion-icon name="person-outline"></ion-icon><br>Profile
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <div class="se-pre-con">
+        <div class="lds-ripple">
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div class="overlay"></div>
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/customize.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script type="text/javascript">
+    if (user_data != null) {
+        var bookingData = $.ajax({
+            async: false,
+            url: api_url + "/transactions/generated_acs/" + user_data[0].ID,
+            type: 'get',
+            // data: { cpass:cpass, pass:pass }
+        }).responseJSON;
+        var bookingData = bookingData.data;
+        console.log(bookingData);
+
+        if (bookingData.length > 0) {
+            var bookingsHTML = ``;
+            for (var i = 0; i < bookingData.length; i++) {
+
+                bookingsHTML += `<a href="transaction-details.html?id=${bookingData[i].ID}">
+                    <div class="card overflow-hidden">
+                        <div class="card-content">
+                            <div class="card-body cleartfix">
+                                <div class="media align-items-stretch">
+                                    <div class="align-self-center">
+                                        <ion-icon class="icon-notification" name="wallet-outline"></ion-icon>
+                                    </div>
+                                    <div class="media-body">
+                                        <h6 class="fs-12"><span>Aadhaar: </span>${bookingData[i].adhar}</h6>
+                                        <h6 class="fs-12"><span></span>${bookingData[i].customer_name}</h6>
+                                        <h6 class="fs-12"><span></span>${bookingData[i].ac_no}</h6>
+                                        <h6 class="fs-12"><span></span>${bookingData[i].created_at}</h6>
+                                    </div>
+                                    <div class="text-right">
+                                        <h6>${bookingData[i].amount}/-</h6>
+                                        <h6 class="fs-12">${bookingData[i].transaction_mode}</h6>
+                                        <h6 class="fs-12">${bookingData[i].transaction_type}</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </a>`;
+            }
+            $("#bookings").html(bookingsHTML);
+        }
+
+        $("#searchQuery").keyup(function() {
+        	if ($(this).val() == "") {
+	            $("#bookings").html("");
+	        } else {
+	        	queryData = $("#searchQuery").val();
+	        	var searchHTML = $.ajax({
+		            async: false,
+		            url: api_url + "/transactions/search/" + user_data[0].ID,
+		            type: 'post',
+		            data: { query:$(this).val(), field:'adhar' }
+		        }).responseJSON;
+		        var searchHTML = searchHTML.data;
+		        console.log(searchHTML);
+
+		        if (searchHTML.length > 0) {
+		            var bookingsHTML = ``;
+		            for (var i = 0; i < searchHTML.length; i++) {
+
+		                bookingsHTML += `<a href="transaction-details.html?id=${searchHTML[i].ID}">
+		                    <div class="card overflow-hidden">
+		                        <div class="card-content">
+		                            <div class="card-body cleartfix">
+		                                <div class="media align-items-stretch">
+		                                    <div class="align-self-center">
+		                                        <ion-icon class="icon-notification" name="wallet-outline"></ion-icon>
+		                                    </div>
+		                                    <div class="media-body">
+		                                        <h6 class="fs-12"><span>Aadhaar: </span>${searchHTML[i].adhar}</h6>
+		                                        <h6 class="fs-12"><span></span>${searchHTML[i].customer_name}</h6>
+                                                <h6 class="fs-12"><span></span>${searchHTML[i].ac_no}</h6>
+		                                        <h6 class="fs-12"><span></span>${searchHTML[i].created_at}</h6>
+		                                    </div>
+		                                    <div class="text-right">
+		                                        <h6>${searchHTML[i].amount}/-</h6>
+		                                        <h6 class="fs-12">${searchHTML[i].transaction_mode}</h6>
+		                                        <h6 class="fs-12">${searchHTML[i].transaction_type}</h6>
+		                                    </div>
+		                                </div>
+		                            </div>
+		                        </div>
+		                    </div>
+		                </a>`;
+		            }
+		            $("#bookings").html(bookingsHTML);
+		        }else{
+		        	$("#bookings").html("");
+		        }
+	        }
+	    });
+
+        var offset = 1;
+        $(window).on("scroll", function() {
+        	var queryData = $("#searchQuery").val();
+        	if(queryData == ''){
+	            if (($(window).scrollTop() + $(window).height()) > ($(document).height() - 50)) {
+	                offset++;
+	                $.ajax({
+	                    type: "GET",
+	                    url: api_url + "/transactions/generated_acs/" + user_data[0].ID + '/' + offset,
+	                    success: function(data) {
+	                        console.log(data);
+	                        // show_products(data);
+	                        var product_data = data.data;
+	                        var bookingsHTML = ``;
+
+	                        if (data.success == true) {
+	                            for (var i = 0; i < product_data.length; i++) {
+	                                bookingsHTML += `<a href="transaction-details.html?id=${product_data[i].ID}">
+					                    <div class="card overflow-hidden">
+					                        <div class="card-content">
+					                            <div class="card-body cleartfix">
+					                                <div class="media align-items-stretch">
+					                                    <div class="align-self-center">
+					                                        <ion-icon class="icon-notification" name="wallet-outline"></ion-icon>
+					                                    </div>
+					                                    <div class="media-body">
+					                                        <h6 class="fs-12"><span>Aadhaar: </span>${product_data[i].adhar}</h6>
+					                                        <h6 class="fs-12"><span></span>${product_data[i].customer_name}</h6>
+                                                            <h6 class="fs-12"><span></span>${product_data[i].ac_no}</h6>
+					                                        <h6 class="fs-12"><span></span>${product_data[i].created_at}</h6>
+					                                    </div>
+					                                    <div class="text-right">
+					                                        <h6>${product_data[i].amount}/-</h6>
+					                                        <h6 class="fs-12">${product_data[i].transaction_mode}</h6>
+					                                        <h6 class="fs-12">${product_data[i].transaction_type}</h6>
+					                                    </div>
+					                                </div>
+					                            </div>
+					                        </div>
+					                    </div>
+					                </a>`;
+	                            }
+	                            $("#bookings").append(bookingsHTML);
+	                        }
+
+	                    }
+	                });
+	            }
+	        }else{
+	        	if (($(window).scrollTop() + $(window).height()) > ($(document).height() - 50)) {
+	                offset++;
+	                $.ajax({
+	                    type: "POST",
+	                    data: { query:queryData, field:'adhar' },
+	                    url: api_url + "/transactions/search/" + user_data[0].ID + '/' + offset,
+	                    success: function(data) {
+	                        console.log(data);
+	                        // show_products(data);
+	                        var product_data = data.data;
+	                        var bookingsHTML = ``;
+
+	                        if (data.success == true) {
+	                            for (var i = 0; i < product_data.length; i++) {
+	                                bookingsHTML += `<a href="transaction-details.html?id=${product_data[i].ID}">
+					                    <div class="card overflow-hidden">
+					                        <div class="card-content">
+					                            <div class="card-body cleartfix">
+					                                <div class="media align-items-stretch">
+					                                    <div class="align-self-center">
+					                                        <ion-icon class="icon-notification" name="wallet-outline"></ion-icon>
+					                                    </div>
+					                                    <div class="media-body">
+					                                        <h6 class="fs-12"><span>Aadhaar: </span>${product_data[i].adhar}</h6>
+					                                        <h6 class="fs-12"><span></span>${product_data[i].customer_name}</h6>
+                                                            <h6 class="fs-12"><span></span>${product_data[i].ac_no}</h6>
+					                                        <h6 class="fs-12"><span></span>${product_data[i].created_at}</h6>
+					                                    </div>
+					                                    <div class="text-right">
+					                                        <h6>${product_data[i].amount}/-</h6>
+					                                        <h6 class="fs-12">${product_data[i].transaction_mode}</h6>
+					                                        <h6 class="fs-12">${product_data[i].transaction_type}</h6>
+					                                    </div>
+					                                </div>
+					                            </div>
+					                        </div>
+					                    </div>
+					                </a>`;
+	                            }
+	                            $("#bookings").append(bookingsHTML);
+	                        }
+
+	                    }
+	                });
+	            }
+	        }
+        });
+    }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,319 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="icon" href="favicon.png" type="../favicon.png" sizes="16x16" />
+    <title>Mobile App</title>
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link href="css/animate.css" rel='stylesheet' type='text/css' />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <nav id="sidebar" class="side-nav">
+        <div id="dismiss">
+            <ion-icon name="arrow-back-outline"></ion-icon>
+        </div>
+        <div class="sidebar-header">
+            <center>
+                <div class="logo"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></div>
+            </center>
+        </div>
+        <ul class="list-unstyled components">
+            <li><a href="home.html">
+                    <ion-icon name="create-outline"></ion-icon> Create
+                </a>
+            </li>
+            <li><a href="report.html">
+                    <ion-icon name="book-outline"></ion-icon> Report
+                </a>
+            </li>
+            <li><a href="monthly-report.html">
+                    <ion-icon name="book-outline"></ion-icon> Monthly Report
+                </a>
+            </li>
+            <li><a href="transaction.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Transaction
+                </a>
+            </li>
+            <li>
+                <a href="search.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Advanced Search
+                </a>
+            </li>
+
+            <li>
+                <a href="#ac" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> A/C Management
+                </a>
+                <ul class="collapse list-unstyled" id="ac">
+                    <li>
+                        <a href="new-acs.html">New A/C Lists</a>
+                    </li>
+                    <li>
+                        <a href="ac-generated.html">A/C Generated</a>
+                    </li>
+                    <li>
+                        <a href="informed-to-customers.html">Informed to Customers</a>
+                    </li>
+                    <li>
+                        <a href="ac-delivered.html">A/C Delivered</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#homeSubmenu" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> My Account
+                </a>
+                <ul class="collapse list-unstyled" id="homeSubmenu">
+                    <li>
+                        <a href="profile.html">Edit Profile</a>
+                    </li>
+                    <li>
+                        <a href="password.html">Reset Password</a>
+                    </li>
+                    <li>
+                        <a href="cash.html">Cash Management</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="logout.html">
+                    <ion-icon name="power-outline"></ion-icon> Logout
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <!-- -->
+    <div class="main-wrap inner-page">
+        <header>
+            <nav class="top-nav">
+                <ul>
+                    <li>
+                        <a href="#" class="toggle-btn" id="sidebarCollapse">
+                            <ion-icon name="menu-outline"></ion-icon>
+                        </a>
+                    </li>
+                    <li><a href="#" class="brand"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></a></li>
+                    <li>
+                        <fieldset class="search-box">
+                            <input type="text" class="form-control" placeholder="Find something here" id="search">
+                        </fieldset>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <section class="fluid-box product-details pb-90">
+            <div class="container">
+                <div id="bookings">
+                    <div class="card overflow-hidden">
+                        <div class="card-content">
+                            <div class="card-body cleartfix">
+                                <div class="media align-items-stretch">
+                                    <div class="align-self-center">
+                                        <ion-icon class="icon-notification" name="wallet-outline"></ion-icon>
+                                    </div>
+                                    <div class="media-body">
+                                        <h6 class="fs-12" id="adhar"><span>Aadhaar: </span>123456789123</h6>
+                                        <h6 class="fs-12" id="phone"><span>Phone: </span>1234567890</h6>
+                                        <h6 class="fs-12" id="Name">Arup Kumar Jana</h6>
+                                        <h6 class="fs-12" id="date_time">20-04-2021 12:20:30</h6>
+                                    </div>
+                                    <div class="text-right">
+                                        <h6 id="amount">500/-</h6>
+                                        <h6 class="fs-12" id="transactionMode">AEPS</h6>
+                                        <h6 class="fs-12" id="transactionType">DEPOSIT</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <div class="form-group" id="newAcField">
+                    <label>A/C No.</label>
+                    <input type="text" class="form-control" id="ac_no" placeholder="Enter the Ammount" minlength="14">
+                </div>
+                <div class="form-group">
+                    <label>Remarks</label>
+                    <textarea class="form-control" id="remarks" placeholder="Enter the Remarks"></textarea>
+                </div>
+                <div class="form-group" id="statusField"></div>
+                <div class="login-form">
+                    <button type="button" id="update" class="basic-btn">Update</button>
+                </div>
+                <br>
+                <div class="login-form">
+                    <button type="button" id="delete" class="basic-btn" style="background: #ff0707;">Delete Transaction</button>
+                </div>
+                <br>
+                <div class="login-form" id="editBtn"></div>
+                <br>
+                <div class="login-form" id="smsbtn"></div>
+                <br>
+                <div class="login-form" id="printSlip"></div>
+            </div>
+        </section>
+        <nav class="navbar">
+            <ul>
+                <li>
+                    <a href="home.html">
+                        <ion-icon name="create-outline"></ion-icon><br>Create
+                    </a>
+                </li>
+                <li>
+                    <a href="report.html">
+                        <ion-icon name="book-outline"></ion-icon><br>Report
+                    </a>
+                </li>
+                <li>
+                    <a href="transaction.html" class="active">
+                        <ion-icon name="swap-horizontal-outline"></ion-icon><br>Transaction
+                    </a>
+                </li>
+                <li>
+                    <a href="profile.html">
+                        <ion-icon name="person-outline"></ion-icon><br>Profile
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <div class="se-pre-con">
+        <div class="lds-ripple">
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div class="overlay"></div>
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/customize.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script src="cordova.js"></script>
+    <script type="text/javascript">
+        function swal(title, text, icon) {
+            Swal.fire({
+                title: title,
+                text: text,
+                icon: icon
+            });
+        }
+    </script>
+    <script src="sms.js"></script>
+    <script type="text/javascript">
+    if (user_data != null) {
+        var url = new URL(window.location.href);
+        var id = url.searchParams.get("id");
+
+        var details = $.ajax({
+            async: false,
+            url: api_url + "/transactions/edit/" + id,
+            type: 'get',
+            // data: { cpass:cpass, pass:pass }
+        }).responseJSON;
+        var details = details.details;
+        console.log(details);
+
+        $('#adhar').html('<span>Aadhaar: </span>' + details.adhar);
+        $('#amount').html(details.amount + '/-');
+        $('#date_time').html(details.created_at);
+        $('#Name').html(details.customer_name);
+        $('#phone').html('<span>Phone: </span><a href="tel:' + details.phone + '">' + details.phone + '</a>');
+        $('#transactionMode').html(details.transaction_mode);
+        $('#transactionType').html(details.transaction_type);
+        $('#ac_no').val(details.ac_no);
+        $('#editBtn').html(`<a href="home.html?id=${id}" class="basic-btn">Edit</a>`);
+
+        if(details.transaction_mode == 'NEW A/C'){
+            var statusField = `<label for="status" class="form-label">A/C Status</label>
+            <select id="status" class="form-control">
+                <option value="Processing" ${ details.status == 'Processing' ? 'selected' : '' }>Processing</option>
+                <option value="A/C Generated" ${ details.status == 'A/C Generated' ? 'selected' : '' }>A/C Generated</option>
+                <option value="Informed" ${ details.status == 'Informed' ? 'selected' : '' }>Informed</option>
+                <option value="Delivered" ${ details.status == 'Delivered' ? 'selected' : '' }>Delivered</option>
+            </select>`;
+            $('#statusField').html(statusField);
+            $('#newAcField').show();
+            $('#printSlip').html(`<a target="_blank" href="https://csp.erisetechnology.com/index.php/ac_opening_slip/${id}" class="basic-btn">UCO A/C RECEIPT</a>`);
+        }else{
+        	$('#newAcField').hide();
+        }
+
+        $('#remarks').val(details.remarks);
+
+        $('#update').click(function() {
+            $('#update').attr("disabled", true);
+            var remarks = $('#remarks').val();
+            var ac_no = $('#ac_no').val();
+            var status = $('#status').val();
+
+            if(status == 'A/C Generated'){
+                $('#smsbtn').html(`<a href="sms:${details.phone}?body=A/C No:${ac_no} IFSC:UCBA0001423 (Diposit:${details.amount}) is Generated. Collect the passbook after 10 Days & bring Your Aadhaar Card (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(status == 'Informed'){
+                $('#smsbtn').html(`<a href="sms:${details.phone}?body=Your Passbook is ready (A/C No:${ac_no}). Kindly Collect the passbook. Must bring Your Aadhaar Card. (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }
+
+            if(details.transaction_mode == 'NEW A/C'){
+                var status = $('#status').val();
+            }else{
+                var status = 'Delivered';
+            }
+
+            var msg = $.ajax({
+                async: false,
+                url: api_url + "/transactions/edit/" + id,
+                type: 'post',
+                data: { remarks:remarks, ac_no:ac_no, status:status }
+            }).responseJSON;
+
+            if (msg.success == true) {
+                swal("Great!", msg.message, "success");
+                $('#update').attr("disabled", false);
+            } else {
+                swal("Oops!", msg.message, "warning");
+                $('#update').attr("disabled", false);
+            }
+        });
+
+        $('#delete').click(function() {
+            Swal.fire({
+                title: "Are you sure?",
+                text: "Once deleted, you will not be able to recover this Transaction!",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonColor: "#d33",
+                cancelButtonColor: "#3085d6",
+                confirmButtonText: "Yes, delete it!"
+            })
+            .then((result) => {
+                if (result.isConfirmed) {
+                    var response = $.ajax({
+                        async: false,
+                        url: api_url + "/transactions/delete-record/" + id,
+                        type: 'get',
+                        // data: { cpass:cpass, pass:pass }
+                    }).responseJSON;
+
+                    window.location = "transaction.html";
+                } else {
+                    Swal.fire("Your Transaction Record is safe!");
+                }
+            });
+        });
+    }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="icon" href="favicon.png" type="../favicon.png" sizes="16x16" />
+    <title>Mobile App</title>
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link href="css/animate.css" rel='stylesheet' type='text/css' />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <nav id="sidebar" class="side-nav">
+        <div id="dismiss">
+            <ion-icon name="arrow-back-outline"></ion-icon>
+        </div>
+        <div class="sidebar-header">
+            <center>
+                <div class="logo"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></div>
+            </center>
+        </div>
+        <ul class="list-unstyled components">
+            <li><a href="home.html">
+                    <ion-icon name="create-outline"></ion-icon> Create
+                </a>
+            </li>
+            <li><a href="transaction.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Transaction
+                </a>
+            </li>
+            <li>
+                <a href="search.html">
+                    <ion-icon name="search-outline"></ion-icon> Advanced Search
+                </a>
+            </li>
+            <li>
+                <a href="#report" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="bar-chart-outline"></ion-icon> Report
+                </a>
+                <ul class="collapse list-unstyled" id="report">
+                    <li>
+                        <a href="report.html">Daily Reports</a>
+                    </li>
+                    <li>
+                        <a href="monthly-report.html">Monthly Reports</a>
+                    </li>
+                    <li>
+                        <a href="previous-report.html">Previous Month Reports</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#ac" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="finger-print-outline"></ion-icon> A/C Management
+                </a>
+                <ul class="collapse list-unstyled" id="ac">
+                    <li>
+                        <a href="new-acs.html">New A/C Lists</a>
+                    </li>
+                    <li>
+                        <a href="ac-generated.html">A/C Generated</a>
+                    </li>
+                    <li>
+                        <a href="informed-to-customers.html">Informed to Customers</a>
+                    </li>
+                    <li>
+                        <a href="ac-delivered.html">A/C Delivered</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#profile" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> My Account
+                </a>
+                <ul class="collapse list-unstyled" id="profile">
+                    <li>
+                        <a href="profile.html">Edit Profile</a>
+                    </li>
+                    <li>
+                        <a href="password.html">Reset Password</a>
+                    </li>
+                    <li>
+                        <a href="cash.html">Cash Management</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="logout.html">
+                    <ion-icon name="power-outline"></ion-icon> Logout
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <!-- -->
+    <div class="main-wrap inner-page">
+        <header>
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="#" class="toggle-btn" id="sidebarCollapse">
+                            <ion-icon name="menu-outline"></ion-icon>
+                        </a></li>
+                    <li><a href="#" class="brand"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></a></li>
+                    <li>
+                        <fieldset class="search-box">
+                            <input type="text" class="form-control" placeholder="Find something here" id="search">
+                            <!-- <a href="#" class="back"><ion-icon name="arrow-back-outline"></ion-icon></a> -->
+                        </fieldset>
+                        <!-- <a href="search.html" class="toggle-btn"><ion-icon name="search-outline"></ion-icon></a> -->
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <section class="fluid-box product-listing pt-90">
+        <div class="container">
+            <div class="title-div">
+                <center>
+                    <h2>New Transaction</h2>
+                </center>
+            </div>
+            <!-- Title end -->
+        </div>
+        <div class="container">
+            <form id="newTransactionForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" class="form-control" id="customer_name" placeholder="Enter name">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" class="form-control" id="phone" placeholder="Enter phone number">
+                </div>
+                <div class="form-group">
+                    <label>Adhar Card Number</label>
+                    <input type="text" class="form-control" id="adhar" placeholder="Enter Adhar Number">
+                </div>
+                <div class="form-group">
+                    <label for="transaction_mode" class="form-label">Method of Transaction</label>
+                    <select id="transaction_mode" class="form-control">
+                        <option value="AEPS">AEPS</option>
+                        <option value="ATM">ATM</option>
+                        <option value="OTHERS">OTHERS</option>
+                        <option value="NEW A/C">NEW A/C</option>
+                        <option value="AXIS A/C">AXIS A/C</option>
+                        <option value="AXIS CURRENT A/C">AXIS CURRENT A/C</option>
+                        <option value="APY">APY</option>
+                        <option value="PMJJBY">PMJJBY</option>
+                        <option value="PMSBY">PMSBY</option>
+                        <option value="PASSBOOK_UPDATE">PASSBOOK UPDATE</option>
+                    </select>
+                </div>
+                <div class="form-group" id="transaction_typeSection">
+                    <label for="transaction_type" class="form-label">Type of Transaction</label>
+                    <select id="transaction_type" class="form-control">
+                        <option value="DEPOSIT">DEPOSIT</option>
+                        <option value="WITHDRAWAL">WITHDRAWAL</option>
+                        <option value="FUND TRANSFER">FUND TRANSFER</option>
+                    </select>
+                </div>
+                <div class="form-group" id="amountSection">
+                    <label>Ammount</label>
+                    <input type="text" class="form-control" id="amount" placeholder="Enter the Ammount" value="0">
+                </div>
+                <div class="form-group" id="newAcNo">
+                    <label>A/C No:</label>
+                    <input type="text" class="form-control" id="ac_no" placeholder="Enter the A/C No." minlength="6">
+                </div>
+                <div class="form-group" id="custID">
+                    <label>A/C Opening ID:</label>
+                    <input type="text" class="form-control" id="ac_opening_id" placeholder="Enter the Ammount" minlength="6">
+                </div>
+                <div class="login-form">
+                    <button type="button" id="addNew" class="basic-btn">Submit</button>
+                </div>
+                <br>
+                <div class="login-form">
+                    <a href="home.html" class="basic-btn">Reset Data</a>
+                </div>
+                <br>
+                <div class="login-form" id="smsbtn"></div>
+            </form>
+        </div>
+    </section>
+    </section>
+    <nav class="navbar">
+        <ul>
+            <li>
+                <a href="home.html" class="active">
+                    <ion-icon name="create-outline"></ion-icon><br>Create
+                </a>
+            </li>
+            <li>
+                <a href="report.html">
+                    <ion-icon name="book-outline"></ion-icon><br>Report
+                </a>
+            </li>
+            <li>
+                <a href="transaction.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon><br>Transaction
+                </a>
+            </li>
+            <li>
+                <a href="profile.html">
+                    <ion-icon name="person-outline"></ion-icon><br>Profile
+                </a>
+            </li>
+        </ul>
+    </nav>
+    </div>
+    <!-- <div class="se-pre-con">
+        <div class="lds-ripple">
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div class="overlay"></div> -->
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- sweetalart 2 js -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/customize.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script type="text/javascript">
+    $('#newAcNo').hide();
+    $('#custID').hide();
+    var url = new URL(window.location.href);
+    var id = url.searchParams.get("id");
+
+    if(id != null){
+        var details = $.ajax({
+            async: false,
+            url: api_url + "/transactions/edit/" + id,
+            type: 'get',
+            // data: { cpass:cpass, pass:pass }
+        }).responseJSON;
+        var details = details.details;
+        console.log(details);
+
+        $('#adhar').val(details.adhar);
+        $('#amount').val(details.amount);
+        $('#customer_name').val(details.customer_name);
+        $('#phone').val(details.phone);
+        $('#ac_no').val(details.ac_no);
+        $('#ac_opening_id').val(details.ac_opening_id);
+
+        var transaction_mode = `<option value="AEPS" ${details.transaction_mode == 'AEPS' ? 'selected' : ''}>AEPS</option>
+        <option value="ATM" ${details.transaction_mode == 'ATM' ? 'selected' : ''}>ATM</option>
+        <option value="OTHERS" ${details.transaction_mode == 'OTHERS' ? 'selected' : ''}>OTHERS</option>
+        <option value="NEW A/C" ${details.transaction_mode == 'NEW A/C' ? 'selected' : ''}>NEW A/C</option>
+        <option value="AXIS A/C" ${details.transaction_mode == 'AXIS A/C' ? 'selected' : ''}>AXIS A/C</option>
+        <option value="AXIS CURRENT A/C" ${details.transaction_mode == 'AXIS CURRENT A/C' ? 'selected' : ''}>AXIS CURRENT A/C</option>
+        <option value="APY" ${details.transaction_mode == 'APY' ? 'selected' : ''}>APY</option>
+        <option value="PMJJBY" ${details.transaction_mode == 'PMJJBY' ? 'selected' : ''}>PMJJBY</option>
+        <option value="PMSBY" ${details.transaction_mode == 'PMSBY' ? 'selected' : ''}>PMSBY</option>
+        <option value="PASSBOOK_UPDATE" ${details.transaction_mode == 'PASSBOOK_UPDATE' ? 'selected' : ''}>PASSBOOK UPDATE</option>`;
+        $('#transaction_mode').html(transaction_mode);
+
+        var transaction_mode = details.transaction_mode;
+
+        if( transaction_mode == 'NEW A/C' || transaction_mode == 'AXIS A/C' || transaction_mode == 'AXIS CURRENT A/C'){
+
+            $('#newAcNo').show();
+            $('#custID').show();
+            $('#amountSection').show();
+            $('#transaction_typeSection').show();
+            $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option>`);
+
+        }else if( transaction_mode == 'ATM' || transaction_mode == 'AEPS' || transaction_mode == 'OTHERS' ){
+
+            $('#newAcNo').hide();
+            $('#amountSection').show();
+            $('#transaction_typeSection').show();
+            $('#custID').hide();
+
+            if(transaction_mode == 'ATM'){
+                $('#transaction_type').html(`<option value="DEPOSIT" ${details.transaction_type == 'DEPOSIT' ? 'selected' : ''}>DEPOSIT</option><option value="WITHDRAWAL" ${details.transaction_type == 'WITHDRAWAL' ? 'selected' : ''}>WITHDRAWAL</option>`);
+            }else if(transaction_mode == 'AEPS'){
+                $('#transaction_type').html(`<option value="DEPOSIT" ${details.transaction_type == 'DEPOSIT' ? 'selected' : ''}>DEPOSIT</option><option value="WITHDRAWAL" ${details.transaction_type == 'WITHDRAWAL' ? 'selected' : ''}>WITHDRAWAL</option><option value="FUND TRANSFER" ${details.transaction_type == 'FUND TRANSFER' ? 'selected' : ''}>FUND TRANSFER</option>`);
+            }else{
+                $('#transaction_type').html(`<option value="DEPOSIT" ${details.transaction_type == 'DEPOSIT' ? 'selected' : ''}>DEPOSIT</option><option value="WITHDRAWAL" ${details.transaction_type == 'WITHDRAWAL' ? 'selected' : ''}>WITHDRAWAL</option><option value="FUND TRANSFER" ${details.transaction_type == 'FUND TRANSFER' ? 'selected' : ''}>FUND TRANSFER</option><option value="ATM WITHDRAWAL" ${details.transaction_type == 'ATM WITHDRAWAL' ? 'selected' : ''}>ATM WITHDRAWAL</option><option value="OTHERS" ${details.transaction_type == 'OTHERS' ? 'selected' : ''}>OTHERS</option>`);
+            }
+
+        }else if( transaction_mode == 'APY' || transaction_mode == 'PMJJBY' || transaction_mode == 'PMSBY' ){
+
+            $('#newAcNo').show();
+            $('#amount').val(0);
+            $('#amountSection').hide();
+            $('#transaction_typeSection').hide();
+            $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option>`);
+            $('#custID').show();
+
+        }else if(transaction_mode == 'PASSBOOK_UPDATE'){
+            $('#transaction_typeSection').hide();
+            $('#newAcNo').show();
+            $('#amount').val(0);
+            $('#amountSection').hide();
+            $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option>`);
+            $('#custID').show();
+        }
+    }
+
+    // New Acc
+    $('#transaction_mode').change(function(){
+        var transaction_mode = $('#transaction_mode').val();
+        var transactionTypeHTML = `<option value="DEPOSIT">DEPOSIT</option>
+        <option value="WITHDRAWAL">WITHDRAWAL</option>
+        <option value="FUND TRANSFER">FUND TRANSFER</option>
+        <option value="ATM WITHDRAWAL">ATM WITHDRAWAL</option>
+        <option value="OTHERS">OTHERS</option>`;
+
+        if( transaction_mode == 'NEW A/C' || transaction_mode == 'AXIS A/C' || transaction_mode == 'AXIS CURRENT A/C'){
+
+            $('#newAcNo').show();
+            $('#amountSection').show();
+            $('#custID').show();
+            $('#transaction_typeSection').show();
+            $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option>`);
+
+        }else if( transaction_mode == 'ATM' || transaction_mode == 'AEPS' || transaction_mode == 'OTHERS' ){
+
+            $('#newAcNo').hide();
+            $('#amountSection').show();
+            $('#custID').hide();
+            $('#transaction_typeSection').show();
+
+            if(transaction_mode == 'ATM'){
+                $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option><option value="WITHDRAWAL">WITHDRAWAL</option>`);
+            }else if(transaction_mode == 'AEPS'){
+                $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option><option value="WITHDRAWAL">WITHDRAWAL</option><option value="FUND TRANSFER">FUND TRANSFER</option>`);
+            }else if(transaction_mode == 'OTHERS'){
+                $('#transaction_type').html(transactionTypeHTML);
+            }
+
+        }else if( transaction_mode == 'APY' || transaction_mode == 'PMJJBY' || transaction_mode == 'PMSBY' ){
+
+            $('#newAcNo').show();
+            $('#custID').show();
+            $('#amount').val(0);
+            $('#amountSection').hide();
+            $('#transaction_typeSection').hide();
+            $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option>`);
+
+        }else if(transaction_mode == 'PASSBOOK_UPDATE'){
+            $('#transaction_typeSection').hide();
+            $('#newAcNo').show();
+            $('#custID').show();
+            $('#amount').val(0);
+            $('#adhar').val('000000000000');
+            $('#phone').val('0000000000');
+            $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option>`);
+        }
+    });
+
+    $('#transaction_type').change(function(){
+        var transaction_mode = $('#transaction_mode').val();
+        var transaction_type = $('#transaction_type').val();
+
+        if(transaction_mode == 'OTHERS' && transaction_type == 'FUND TRANSFER'){
+            $('#newAcNo').show();
+            // $('#adhar').val('000000000000');
+        }else if(transaction_mode == 'OTHERS' && transaction_type != 'FUND TRANSFER'){
+            $('#newAcNo').hide();
+        }
+    });
+
+    $("#addNew").click(function() {
+        // $('#addNew').attr("disabled", true);
+        var customer_name = $('#customer_name').val();
+        var adhar = $('#adhar').val();
+        var phone = $('#phone').val();
+        var transaction_mode = $('#transaction_mode').val();
+        var transaction_type = $('#transaction_type').val();
+        var amount = $('#amount').val();
+        var ac_no = $('#ac_no').val();
+        var ac_opening_id = $('#ac_opening_id').val();
+        var status = ( ac_no != '' ? 'A/C Generated' : 'Processing');
+
+        if(id != null){
+            var msg = $.ajax({
+                async: false,
+                url: api_url + "/transactions/add/" + user_data[0].ID,
+                type: 'post',
+                data: { ID:id, customer_name: customer_name, adhar: adhar, phone: phone, transaction_mode: transaction_mode, transaction_type: transaction_type, amount: amount, ac_no:ac_no, status:status, ac_opening_id:ac_opening_id }
+            }).responseJSON;
+        }else{
+            var msg = $.ajax({
+                async: false,
+                url: api_url + "/transactions/add/" + user_data[0].ID,
+                type: 'post',
+                data: { customer_name: customer_name, adhar: adhar, phone: phone, transaction_mode: transaction_mode, transaction_type: transaction_type, amount: amount, ac_no:ac_no, status:status, ac_opening_id:ac_opening_id }
+            }).responseJSON;
+        }
+
+        if (msg.success == true) {
+            if(transaction_mode == 'NEW A/C'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=A/C No:${ac_no} IFSC:UCBA0001423 (Diposit:${amount}) is Generated. Collect the passbook after 10 Days & bring Your Aadhaar Card (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'AEPS' && (transaction_type == 'DEPOSIT' || transaction_type == 'FUND TRANSFER')){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been credited with ${amount}/- Aadhaar Linked:${adhar} (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'AEPS' && transaction_type == 'WITHDRAWAL'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been debited with ${amount}/- Aadhaar Linked:${adhar} (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'ATM' && (transaction_type == 'DEPOSIT' || transaction_type == 'FUND TRANSFER')){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been credited with ${amount}/- via ATM (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'ATM' && transaction_type == 'WITHDRAWAL'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been debited with ${amount}/- via ATM (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'OTHERS' && transaction_type == 'DEPOSIT'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been credited with ${amount}/- Aadhaar Linked:${adhar} (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'OTHERS' && transaction_type == 'WITHDRAWAL'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been debited with ${amount}/- Aadhaar Linked:${adhar} (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'OTHERS' && transaction_type == 'ATM WITHDRAWAL'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C has been debited with ${amount}/- via ATM (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }else if(transaction_mode == 'OTHERS' && transaction_type == 'FUND TRANSFER'){
+                $('#smsbtn').html(`<a href="sms:${phone}?body=Dear ${customer_name}, Your A/C:${ac_no} has been credited with ${amount}/- (UCO Bank Kalitala, bankingservicepoint.co.in)" class="basic-btn">SEND MESSAGE</a>`);
+            }
+            swal("Great!", msg.message, "success");
+            // $('#addNew').attr("disabled", false);
+        } else {
+            swal("Oops!", msg.message, "warning");
+            // $('#addNew').attr("disabled", false);
+        }
+    });
+
+    $('#reset').click(function(){
+        // $('#newTransactionForm').reset();
+        $('#transaction_typeSection').show();
+        $('#amount').val(0);
+        $('#newAcNo').hide();
+        $('#amountSection').show();
+        $('#transaction_type').html(`<option value="DEPOSIT">DEPOSIT</option><option value="WITHDRAWAL">WITHDRAWAL</option><option value="FUND TRANSFER">FUND TRANSFER</option>`);
+        $('#transaction_mode').val('AEPS');
+    });
+    </script>
+</body>
+
+</html>

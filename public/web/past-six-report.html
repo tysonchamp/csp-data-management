@@ -1,0 +1,241 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="icon" href="favicon.png" type="../favicon.png" sizes="16x16" />
+    <title>Mobile App</title>
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css" />
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link href="css/animate.css" rel='stylesheet' type='text/css' />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+
+<body>
+    <nav id="sidebar" class="side-nav">
+        <div id="dismiss">
+            <ion-icon name="arrow-back-outline"></ion-icon>
+        </div>
+        <div class="sidebar-header">
+            <center>
+                <div class="logo"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></div>
+            </center>
+        </div>
+        <ul class="list-unstyled components">
+            <li><a href="home.html">
+                    <ion-icon name="create-outline"></ion-icon> Create
+                </a>
+            </li>
+            <li><a href="report.html">
+                    <ion-icon name="book-outline"></ion-icon> Report
+                </a>
+            </li>
+            <li><a href="monthly-report.html">
+                    <ion-icon name="book-outline"></ion-icon> Monthly Report
+                </a>
+            </li>
+            <li><a href="transaction.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Transaction
+                </a>
+            </li>
+            <li>
+                <a href="search.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon> Advanced Search
+                </a>
+            </li>
+
+            <li>
+                <a href="#ac" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> A/C Management
+                </a>
+                <ul class="collapse list-unstyled" id="ac">
+                    <li>
+                        <a href="new-acs.html">New A/C Lists</a>
+                    </li>
+                    <li>
+                        <a href="ac-generated.html">A/C Generated</a>
+                    </li>
+                    <li>
+                        <a href="informed-to-customers.html">Informed to Customers</a>
+                    </li>
+                    <li>
+                        <a href="ac-delivered.html">A/C Delivered</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="#homeSubmenu" class="toggle" data-toggle="collapse" aria-expanded="false">
+                    <ion-icon name="person-outline"></ion-icon> My Account
+                </a>
+                <ul class="collapse list-unstyled" id="homeSubmenu">
+                    <li>
+                        <a href="profile.html">Edit Profile</a>
+                    </li>
+                    <li>
+                        <a href="password.html">Reset Password</a>
+                    </li>
+                    <li>
+                        <a href="cash.html">Cash Management</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="logout.html">
+                    <ion-icon name="power-outline"></ion-icon> Logout
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <!-- -->
+    <div class="main-wrap inner-page">
+        <header>
+            <nav class="top-nav">
+                <ul>
+                    <li><a href="#" class="toggle-btn" id="sidebarCollapse">
+                            <ion-icon name="menu-outline"></ion-icon>
+                        </a></li>
+                    <li><a href="#" class="brand"><img src="images/logo-2.png" alt="" class="dark-logo"><img src="images/logo-2.png" alt="" class="basic-logo"></a></li>
+                    <li>
+                        <fieldset class="search-box">
+                            <input type="text" class="form-control" placeholder="Find something here" id="search">
+                            <!-- <a href="#" class="back"><ion-icon name="arrow-back-outline"></ion-icon></a> -->
+                        </fieldset>
+                        <!-- <a href="search.html" class="toggle-btn"><ion-icon name="search-outline"></ion-icon></a> -->
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    <section class="fluid-box product-listing pt-90">
+        <div class="container">
+            <div class="title-div">
+                <center>
+                    <h2>Bank Report</h2>
+                    <small>Past Six Month Reports</small>
+                </center>
+            </div>
+            <!-- Title end -->
+        </div>
+        <div class="container">
+            <!-- Body -->
+            <canvas id="bar-chart-horizontal" height="400"></canvas>
+            <!-- /Body -->
+        </div>
+    </section>
+    </section>
+    <nav class="navbar">
+        <ul>
+            <li><a href="home.html">
+                    <ion-icon name="create-outline"></ion-icon><br>Create
+                </a></li>
+            <li><a href="report.html" class="active">
+                    <ion-icon name="book-outline"></ion-icon><br>Report
+                </a></li>
+            <li><a href="transaction.html">
+                    <ion-icon name="swap-horizontal-outline"></ion-icon><br>Transaction
+                </a></li>
+            <li><a href="profile.html">
+                    <ion-icon name="person-outline"></ion-icon><br>Profile
+                </a>
+            </li>
+        </ul>
+    </nav>
+    </div>
+    <div class="se-pre-con">
+        <div class="lds-ripple">
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div class="overlay"></div>
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.0.0/dist/ionicons.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.concat.min.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/customize.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="cordova.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script type="text/javascript">
+    var reportsData = $.ajax({
+        async: false,
+        url: api_url + "/transactions/six_month_report/"+user_data[0].ID,
+        type: 'get',
+        // data: { cpass: cpass, pass: pass }
+    }).responseJSON;
+    console.log(reportsData);
+
+    var month1 = parseInt(Number(reportsData.month1savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month1othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month1money_transferAmount[0].amount))+parseInt(Number(reportsData.month1card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month1card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month1aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month1aeps_DEPOSITAmount[0].amount));
+
+    var month2 = parseInt(Number(reportsData.month2savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month2othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month2money_transferAmount[0].amount))+parseInt(Number(reportsData.month2card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month2card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month2aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month2aeps_DEPOSITAmount[0].amount));
+
+    var month3 = parseInt(Number(reportsData.month3savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month3othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month3money_transferAmount[0].amount))+parseInt(Number(reportsData.month3card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month3card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month3aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month3aeps_DEPOSITAmount[0].amount));
+
+    var month4 = parseInt(Number(reportsData.month4savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month4othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month4money_transferAmount[0].amount))+parseInt(Number(reportsData.month4card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month4card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month4aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month4aeps_DEPOSITAmount[0].amount));
+
+    var month5 = parseInt(Number(reportsData.month5savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month5othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month5money_transferAmount[0].amount))+parseInt(Number(reportsData.month5card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month5card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month5aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month5aeps_DEPOSITAmount[0].amount));
+
+    var month6 = parseInt(Number(reportsData.month6savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month6othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month6money_transferAmount[0].amount))+parseInt(Number(reportsData.month6card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month6card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month6aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month6aeps_DEPOSITAmount[0].amount));
+
+    var month7 = parseInt(Number(reportsData.month7savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month7othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month7money_transferAmount[0].amount))+parseInt(Number(reportsData.month7card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month7card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month7aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month7aeps_DEPOSITAmount[0].amount));
+
+    var month8 = parseInt(Number(reportsData.month8savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month8othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month8money_transferAmount[0].amount))+parseInt(Number(reportsData.month8card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month8card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month8aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month8aeps_DEPOSITAmount[0].amount));
+
+    var month9 = parseInt(Number(reportsData.month9savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month9othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month9money_transferAmount[0].amount))+parseInt(Number(reportsData.month9card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month9card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month9aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month9aeps_DEPOSITAmount[0].amount));
+
+    var month10 = parseInt(Number(reportsData.month10savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month10othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month10money_transferAmount[0].amount))+parseInt(Number(reportsData.month10card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month10card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month10aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month10aeps_DEPOSITAmount[0].amount));
+
+    var month11 = parseInt(Number(reportsData.month11savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month11othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month11money_transferAmount[0].amount))+parseInt(Number(reportsData.month11card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month11card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month11aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month11aeps_DEPOSITAmount[0].amount));
+
+    var month12 = parseInt(Number(reportsData.month12savingsDEPOSITs[0].amount))+parseInt(Number(reportsData.month12othersTransactionAmount[0].amount))+parseInt(Number(reportsData.month12money_transferAmount[0].amount))+parseInt(Number(reportsData.month12card_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month12card_DEPOSITsAmount[0].amount))+parseInt(Number(reportsData.month12aeps_withdrawalAmount[0].amount))+parseInt(Number(reportsData.month12aeps_DEPOSITAmount[0].amount));
+
+    var monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+    var today = new Date();
+    var d;
+    var month = [];
+    var monthCounter = 0;
+
+    for(var i = 11; i > 0; i -= 1) {
+        d = new Date(today.getFullYear(), today.getMonth() - i, 1);
+        month[monthCounter] = monthNames[d.getMonth()];
+        monthCounter++;
+    }
+    month[monthCounter] = monthNames[today.getMonth()];
+    console.log(month);
+
+    // Chart Js
+    new Chart(document.getElementById("bar-chart-horizontal"), {
+        type: 'horizontalBar',
+        data: {
+          labels: month,
+          datasets: [
+            {
+              label: "Total Turnover",
+              backgroundColor: ["#007bff", "#6610f2","#6f42c1","#e83e8c","#dc3545","#28a745","#007bff", "#6610f2","#6f42c1","#e83e8c","#dc3545","#28a745"],
+              data: [month12,month11,month10,month9,month8,month7,month6,month5,month4,month3,month2,month1]
+            }
+          ]
+        },
+        options: {
+          legend: { display: false },
+          title: {
+            display: true,
+            text: 'Past Six Month Total Turnover!'
+          }
+        }
+    });
+
+    
+
+    </script>
+</body>
+
+</html>
